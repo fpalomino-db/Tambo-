@@ -1,0 +1,303 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="ModelEF" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="Boleta">
+    <Key>
+      <PropertyRef Name="idBoleta" />
+    </Key>
+    <Property Name="idBoleta" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="FechaEmision" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="Total" Type="Decimal" Precision="4" Scale="2" Nullable="false" />
+    <Property Name="Eliminado" Type="Boolean" Nullable="false" />
+    <Property Name="UsuarioCreadorId" Type="Int32" Nullable="false" />
+    <Property Name="FechaCreacion" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="UsuarioModificadorId" Type="Int32" Nullable="false" />
+    <Property Name="FechaModificacion" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="idSucursal" Type="Int32" Nullable="false" />
+    <Property Name="idTrabajador" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Sucursal" Relationship="Self.Boleta_Sucursal" FromRole="Boleta" ToRole="Sucursal" />
+    <NavigationProperty Name="DetalleBoleta" Relationship="Self.DetalleBoleta_Boletas" FromRole="Boleta" ToRole="DetalleBoleta" />
+    <NavigationProperty Name="Trabajador" Relationship="Self.Trabajador_Boleta" FromRole="Boleta" ToRole="Trabajador" />
+  </EntityType>
+  <EntityType Name="Categoria">
+    <Key>
+      <PropertyRef Name="idCategoria" />
+    </Key>
+    <Property Name="idCategoria" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Nombre" Type="String" MaxLength="30" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Eliminado" Type="Boolean" Nullable="false" />
+    <Property Name="UsuarioCreadorId" Type="Int32" Nullable="false" />
+    <Property Name="FechaCreacion" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="UsuarioModificadorId" Type="Int32" Nullable="false" />
+    <Property Name="FechaModificacion" Type="DateTime" Nullable="false" Precision="3" />
+    <NavigationProperty Name="Producto" Relationship="Self.Producto_Categoria" FromRole="Categoria" ToRole="Producto" />
+  </EntityType>
+  <EntityType Name="DetalleBoleta">
+    <Key>
+      <PropertyRef Name="idDetalleBoleta" />
+    </Key>
+    <Property Name="idDetalleBoleta" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="idBoleta" Type="Int32" Nullable="false" />
+    <Property Name="idProducto" Type="Int32" Nullable="false" />
+    <Property Name="CantidadProducto" Type="Int32" Nullable="false" />
+    <Property Name="Subtotal" Type="Decimal" Precision="4" Scale="2" Nullable="false" />
+    <Property Name="UsuarioCreadorId" Type="Int32" Nullable="false" />
+    <Property Name="FechaCreacion" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="UsuarioModificadorId" Type="Int32" Nullable="false" />
+    <Property Name="FechaModificacion" Type="DateTime" Nullable="false" Precision="3" />
+    <NavigationProperty Name="Boleta" Relationship="Self.DetalleBoleta_Boletas" FromRole="DetalleBoleta" ToRole="Boleta" />
+    <NavigationProperty Name="Producto" Relationship="Self.DetalleBoleta_Productos" FromRole="DetalleBoleta" ToRole="Producto" />
+  </EntityType>
+  <EntityType Name="Inventario">
+    <Key>
+      <PropertyRef Name="idInventario" />
+    </Key>
+    <Property Name="idInventario" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="StockTotal" Type="Int32" Nullable="false" />
+    <Property Name="UsuarioCreadorId" Type="Int32" Nullable="false" />
+    <Property Name="FechaCreacion" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="UsuarioModificadorId" Type="Int32" Nullable="false" />
+    <Property Name="FechaModificacion" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="idSucursal" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Sucursal" Relationship="Self.Inventario_Sucursal" FromRole="Inventario" ToRole="Sucursal" />
+    <NavigationProperty Name="ProductoInventario" Relationship="Self.ProductoInventario_Inventario" FromRole="Inventario" ToRole="ProductoInventario" />
+  </EntityType>
+  <EntityType Name="Producto">
+    <Key>
+      <PropertyRef Name="idProducto" />
+    </Key>
+    <Property Name="idProducto" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Nombre" Type="String" MaxLength="30" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Descripcion" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="CantidadTotal" Type="Int32" Nullable="false" />
+    <Property Name="PrecioProducto" Type="Decimal" Precision="19" Scale="4" Nullable="false" />
+    <Property Name="Eliminado" Type="Boolean" Nullable="false" />
+    <Property Name="UsuarioCreadorId" Type="Int32" Nullable="false" />
+    <Property Name="FechaCreacion" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="UsuarioModificadorId" Type="Int32" Nullable="false" />
+    <Property Name="FechaModificacion" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="idCategoria" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Categoria" Relationship="Self.Producto_Categoria" FromRole="Producto" ToRole="Categoria" />
+    <NavigationProperty Name="DetalleBoleta" Relationship="Self.DetalleBoleta_Productos" FromRole="Producto" ToRole="DetalleBoleta" />
+    <NavigationProperty Name="ProductoInventario" Relationship="Self.ProductoInventario_Producto" FromRole="Producto" ToRole="ProductoInventario" />
+  </EntityType>
+  <EntityType Name="ProductoInventario">
+    <Key>
+      <PropertyRef Name="idProductoInventario" />
+    </Key>
+    <Property Name="idProductoInventario" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="idProducto" Type="Int32" Nullable="false" />
+    <Property Name="idInventario" Type="Int32" Nullable="false" />
+    <Property Name="Stock" Type="Int32" Nullable="false" />
+    <Property Name="UsuarioCreadorId" Type="Int32" Nullable="false" />
+    <Property Name="FechaCreacion" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="UsuarioModificadorId" Type="Int32" Nullable="false" />
+    <Property Name="FechaModificacion" Type="DateTime" Nullable="false" Precision="3" />
+    <NavigationProperty Name="Inventario" Relationship="Self.ProductoInventario_Inventario" FromRole="ProductoInventario" ToRole="Inventario" />
+    <NavigationProperty Name="Producto" Relationship="Self.ProductoInventario_Producto" FromRole="ProductoInventario" ToRole="Producto" />
+  </EntityType>
+  <EntityType Name="Sucursal">
+    <Key>
+      <PropertyRef Name="idSucursal" />
+    </Key>
+    <Property Name="idSucursal" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Nombre" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Distrito" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Eliminado" Type="Boolean" Nullable="false" />
+    <Property Name="UsuarioCreadorId" Type="Int32" Nullable="false" />
+    <Property Name="FechaCreacion" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="UsuarioModificacdorId" Type="Int32" Nullable="false" />
+    <Property Name="FechaModificacion" Type="DateTime" Nullable="false" Precision="3" />
+    <NavigationProperty Name="Boleta" Relationship="Self.Boleta_Sucursal" FromRole="Sucursal" ToRole="Boleta" />
+    <NavigationProperty Name="Inventario" Relationship="Self.Inventario_Sucursal" FromRole="Sucursal" ToRole="Inventario" />
+  </EntityType>
+  <EntityType Name="Trabajador">
+    <Key>
+      <PropertyRef Name="idTrabajador" />
+    </Key>
+    <Property Name="idTrabajador" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Nombre" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Apellido" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="NombreUsuario" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="CorreoElectronico" Type="String" MaxLength="80" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Contrasenia" Type="String" MaxLength="15" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Eliminado" Type="Boolean" Nullable="false" />
+    <Property Name="UsuarioCreadorId" Type="Int32" Nullable="false" />
+    <Property Name="FechaCreacion" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="UsuarioModificacdorId" Type="Int32" Nullable="false" />
+    <Property Name="FechaModificacion" Type="DateTime" Nullable="false" Precision="3" />
+    <NavigationProperty Name="Boleta" Relationship="Self.Trabajador_Boleta" FromRole="Trabajador" ToRole="Boleta" />
+  </EntityType>
+  <Association Name="Boleta_Sucursal">
+    <End Role="Sucursal" Type="Self.Sucursal" Multiplicity="1" />
+    <End Role="Boleta" Type="Self.Boleta" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Sucursal">
+        <PropertyRef Name="idSucursal" />
+      </Principal>
+      <Dependent Role="Boleta">
+        <PropertyRef Name="idSucursal" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="DetalleBoleta_Boletas">
+    <End Role="Boleta" Type="Self.Boleta" Multiplicity="1" />
+    <End Role="DetalleBoleta" Type="Self.DetalleBoleta" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Boleta">
+        <PropertyRef Name="idBoleta" />
+      </Principal>
+      <Dependent Role="DetalleBoleta">
+        <PropertyRef Name="idBoleta" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="Trabajador_Boleta">
+    <End Role="Trabajador" Type="Self.Trabajador" Multiplicity="1" />
+    <End Role="Boleta" Type="Self.Boleta" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Trabajador">
+        <PropertyRef Name="idTrabajador" />
+      </Principal>
+      <Dependent Role="Boleta">
+        <PropertyRef Name="idTrabajador" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="Producto_Categoria">
+    <End Role="Categoria" Type="Self.Categoria" Multiplicity="1" />
+    <End Role="Producto" Type="Self.Producto" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Categoria">
+        <PropertyRef Name="idCategoria" />
+      </Principal>
+      <Dependent Role="Producto">
+        <PropertyRef Name="idCategoria" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="DetalleBoleta_Productos">
+    <End Role="Producto" Type="Self.Producto" Multiplicity="1" />
+    <End Role="DetalleBoleta" Type="Self.DetalleBoleta" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Producto">
+        <PropertyRef Name="idProducto" />
+      </Principal>
+      <Dependent Role="DetalleBoleta">
+        <PropertyRef Name="idProducto" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="Inventario_Sucursal">
+    <End Role="Sucursal" Type="Self.Sucursal" Multiplicity="1" />
+    <End Role="Inventario" Type="Self.Inventario" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Sucursal">
+        <PropertyRef Name="idSucursal" />
+      </Principal>
+      <Dependent Role="Inventario">
+        <PropertyRef Name="idSucursal" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="ProductoInventario_Inventario">
+    <End Role="Inventario" Type="Self.Inventario" Multiplicity="1" />
+    <End Role="ProductoInventario" Type="Self.ProductoInventario" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Inventario">
+        <PropertyRef Name="idInventario" />
+      </Principal>
+      <Dependent Role="ProductoInventario">
+        <PropertyRef Name="idInventario" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="ProductoInventario_Producto">
+    <End Role="Producto" Type="Self.Producto" Multiplicity="1" />
+    <End Role="ProductoInventario" Type="Self.ProductoInventario" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Producto">
+        <PropertyRef Name="idProducto" />
+      </Principal>
+      <Dependent Role="ProductoInventario">
+        <PropertyRef Name="idProducto" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="BDEFEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="Boleta" EntityType="Self.Boleta" />
+    <EntitySet Name="Categoria" EntityType="Self.Categoria" />
+    <EntitySet Name="DetalleBoleta" EntityType="Self.DetalleBoleta" />
+    <EntitySet Name="Inventario" EntityType="Self.Inventario" />
+    <EntitySet Name="Producto" EntityType="Self.Producto" />
+    <EntitySet Name="ProductoInventario" EntityType="Self.ProductoInventario" />
+    <EntitySet Name="Sucursal" EntityType="Self.Sucursal" />
+    <EntitySet Name="Trabajador" EntityType="Self.Trabajador" />
+    <AssociationSet Name="Boleta_Sucursal" Association="Self.Boleta_Sucursal">
+      <End Role="Sucursal" EntitySet="Sucursal" />
+      <End Role="Boleta" EntitySet="Boleta" />
+    </AssociationSet>
+    <AssociationSet Name="DetalleBoleta_Boletas" Association="Self.DetalleBoleta_Boletas">
+      <End Role="Boleta" EntitySet="Boleta" />
+      <End Role="DetalleBoleta" EntitySet="DetalleBoleta" />
+    </AssociationSet>
+    <AssociationSet Name="Trabajador_Boleta" Association="Self.Trabajador_Boleta">
+      <End Role="Trabajador" EntitySet="Trabajador" />
+      <End Role="Boleta" EntitySet="Boleta" />
+    </AssociationSet>
+    <AssociationSet Name="Producto_Categoria" Association="Self.Producto_Categoria">
+      <End Role="Categoria" EntitySet="Categoria" />
+      <End Role="Producto" EntitySet="Producto" />
+    </AssociationSet>
+    <AssociationSet Name="DetalleBoleta_Productos" Association="Self.DetalleBoleta_Productos">
+      <End Role="Producto" EntitySet="Producto" />
+      <End Role="DetalleBoleta" EntitySet="DetalleBoleta" />
+    </AssociationSet>
+    <AssociationSet Name="Inventario_Sucursal" Association="Self.Inventario_Sucursal">
+      <End Role="Sucursal" EntitySet="Sucursal" />
+      <End Role="Inventario" EntitySet="Inventario" />
+    </AssociationSet>
+    <AssociationSet Name="ProductoInventario_Inventario" Association="Self.ProductoInventario_Inventario">
+      <End Role="Inventario" EntitySet="Inventario" />
+      <End Role="ProductoInventario" EntitySet="ProductoInventario" />
+    </AssociationSet>
+    <AssociationSet Name="ProductoInventario_Producto" Association="Self.ProductoInventario_Producto">
+      <End Role="Producto" EntitySet="Producto" />
+      <End Role="ProductoInventario" EntitySet="ProductoInventario" />
+    </AssociationSet>
+    <FunctionImport Name="ObtenerCategoriasMasVendidos" ReturnType="Collection(ModelEF.ObtenerCategoriasMasVendidos_Result)">
+      <Parameter Name="idSucursal" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="ObtenerProductosConMenosStock" ReturnType="Collection(ModelEF.ObtenerProductosConMenosStock_Result)">
+      <Parameter Name="idSucursal" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="ObtenerProductosMasVendidos" ReturnType="Collection(ModelEF.ObtenerProductosMasVendidos_Result)">
+      <Parameter Name="idSucursal" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="ObtenerSucursalesConMasVentas" ReturnType="Collection(ModelEF.ObtenerSucursalesConMasVentas_Result)" />
+  </EntityContainer>
+  <ComplexType Name="ObtenerCategoriasMasVendidos_Result">
+    <Property Type="Int32" Name="idCategoria" Nullable="false" />
+    <Property Type="String" Name="Nombre" Nullable="false" MaxLength="30" />
+    <Property Type="Int32" Name="NroVentas" Nullable="true" />
+  </ComplexType>
+  <ComplexType Name="ObtenerProductosConMenosStock_Result">
+    <Property Type="Int32" Name="idProducto" Nullable="false" />
+    <Property Type="String" Name="Nombre" Nullable="false" MaxLength="30" />
+    <Property Type="String" Name="Descripcion" Nullable="false" MaxLength="50" />
+    <Property Type="Int32" Name="Stock" Nullable="false" />
+    <Property Type="Decimal" Name="PrecioProducto" Nullable="false" Precision="19" />
+  </ComplexType>
+  <ComplexType Name="ObtenerProductosMasVendidos_Result">
+    <Property Type="Int32" Name="idProducto" Nullable="false" />
+    <Property Type="String" Name="Nombre" Nullable="false" MaxLength="30" />
+    <Property Type="String" Name="Descripcion" Nullable="false" MaxLength="50" />
+    <Property Type="Int32" Name="NroVentas" Nullable="true" />
+    <Property Type="Decimal" Name="PrecioProducto" Nullable="false" Precision="19" />
+  </ComplexType>
+  <ComplexType Name="ObtenerSucursalesConMasVentas_Result">
+    <Property Type="Int32" Name="idSucursal" Nullable="false" />
+    <Property Type="String" Name="Nombre" Nullable="false" MaxLength="50" />
+    <Property Type="String" Name="Distrito" Nullable="false" MaxLength="50" />
+    <Property Type="Int32" Name="CantidadVentas" Nullable="true" />
+  </ComplexType>
+</Schema>

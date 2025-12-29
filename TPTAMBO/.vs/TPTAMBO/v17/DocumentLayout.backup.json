@@ -1,0 +1,222 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{63056F00-E862-4B39-BC55-B9D50392D602}|Datos\\Datos.csproj|c:\\users\\fabia\\downloads\\tf_u202125983\\tf_u202125983\\tptambo\\datos\\dboleta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63056F00-E862-4B39-BC55-B9D50392D602}|Datos\\Datos.csproj|solutionrelative:datos\\dboleta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92F95EE7-473A-4858-B64F-C1FD2ADF82F3}|Negocio\\Negocio.csproj|C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\negocio\\ndetalleboleta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92F95EE7-473A-4858-B64F-C1FD2ADF82F3}|Negocio\\Negocio.csproj|solutionrelative:negocio\\ndetalleboleta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92F95EE7-473A-4858-B64F-C1FD2ADF82F3}|Negocio\\Negocio.csproj|C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\negocio\\ncategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92F95EE7-473A-4858-B64F-C1FD2ADF82F3}|Negocio\\Negocio.csproj|solutionrelative:negocio\\ncategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92F95EE7-473A-4858-B64F-C1FD2ADF82F3}|Negocio\\Negocio.csproj|C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\negocio\\nboleta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92F95EE7-473A-4858-B64F-C1FD2ADF82F3}|Negocio\\Negocio.csproj|solutionrelative:negocio\\nboleta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7390E023-098F-4412-B87B-97751E071BCB}|TPTAMBO\\Presentacion.csproj|C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\tptambo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7390E023-098F-4412-B87B-97751E071BCB}|TPTAMBO\\Presentacion.csproj|solutionrelative:tptambo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7390E023-098F-4412-B87B-97751E071BCB}|TPTAMBO\\Presentacion.csproj|C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\tptambo\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7390E023-098F-4412-B87B-97751E071BCB}|TPTAMBO\\Presentacion.csproj|solutionrelative:tptambo\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7390E023-098F-4412-B87B-97751E071BCB}|TPTAMBO\\Presentacion.csproj|C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\tptambo\\formrsucursal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7390E023-098F-4412-B87B-97751E071BCB}|TPTAMBO\\Presentacion.csproj|solutionrelative:tptambo\\formrsucursal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7390E023-098F-4412-B87B-97751E071BCB}|TPTAMBO\\Presentacion.csproj|C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\tptambo\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7390E023-098F-4412-B87B-97751E071BCB}|TPTAMBO\\Presentacion.csproj|solutionrelative:tptambo\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7390E023-098F-4412-B87B-97751E071BCB}|TPTAMBO\\Presentacion.csproj|C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\tptambo\\formlinventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7390E023-098F-4412-B87B-97751E071BCB}|TPTAMBO\\Presentacion.csproj|solutionrelative:tptambo\\formlinventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7390E023-098F-4412-B87B-97751E071BCB}|TPTAMBO\\Presentacion.csproj|C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\tptambo\\formsreporte2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7390E023-098F-4412-B87B-97751E071BCB}|TPTAMBO\\Presentacion.csproj|solutionrelative:tptambo\\formsreporte2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7390E023-098F-4412-B87B-97751E071BCB}|TPTAMBO\\Presentacion.csproj|C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\tptambo\\formsreporte3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7390E023-098F-4412-B87B-97751E071BCB}|TPTAMBO\\Presentacion.csproj|solutionrelative:tptambo\\formsreporte3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7390E023-098F-4412-B87B-97751E071BCB}|TPTAMBO\\Presentacion.csproj|C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\tptambo\\formsreporte4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7390E023-098F-4412-B87B-97751E071BCB}|TPTAMBO\\Presentacion.csproj|solutionrelative:tptambo\\formsreporte4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7390E023-098F-4412-B87B-97751E071BCB}|TPTAMBO\\Presentacion.csproj|C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\tptambo\\formsreporte5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7390E023-098F-4412-B87B-97751E071BCB}|TPTAMBO\\Presentacion.csproj|solutionrelative:tptambo\\formsreporte5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DBoleta.cs",
+              "DocumentMoniker": "C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\Datos\\DBoleta.cs",
+              "RelativeDocumentMoniker": "Datos\\DBoleta.cs",
+              "ToolTip": "C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\Datos\\DBoleta.cs",
+              "RelativeToolTip": "Datos\\DBoleta.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T19:42:20.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NCategoria.cs",
+              "DocumentMoniker": "C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\Negocio\\NCategoria.cs",
+              "RelativeDocumentMoniker": "Negocio\\NCategoria.cs",
+              "ToolTip": "C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\Negocio\\NCategoria.cs",
+              "RelativeToolTip": "Negocio\\NCategoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T19:42:14.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\TPTAMBO\\Program.cs",
+              "RelativeDocumentMoniker": "TPTAMBO\\Program.cs",
+              "ToolTip": "C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\TPTAMBO\\Program.cs",
+              "RelativeToolTip": "TPTAMBO\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T19:41:46.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\TPTAMBO\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "TPTAMBO\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\TPTAMBO\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "TPTAMBO\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T19:41:38.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NBoleta.cs",
+              "DocumentMoniker": "C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\Negocio\\NBoleta.cs",
+              "RelativeDocumentMoniker": "Negocio\\NBoleta.cs",
+              "ToolTip": "C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\Negocio\\NBoleta.cs",
+              "RelativeToolTip": "Negocio\\NBoleta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T04:25:36.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormRSucursal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\TPTAMBO\\FormRSucursal.cs",
+              "RelativeDocumentMoniker": "TPTAMBO\\FormRSucursal.cs",
+              "ToolTip": "C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\TPTAMBO\\FormRSucursal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "TPTAMBO\\FormRSucursal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T03:01:39.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormLInventario.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\TPTAMBO\\FormLInventario.cs",
+              "RelativeDocumentMoniker": "TPTAMBO\\FormLInventario.cs",
+              "ToolTip": "C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\TPTAMBO\\FormLInventario.cs [Dise\u00F1o]",
+              "RelativeToolTip": "TPTAMBO\\FormLInventario.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T19:41:31.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormSReporte3.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\TPTAMBO\\FormSReporte3.cs",
+              "RelativeDocumentMoniker": "TPTAMBO\\FormSReporte3.cs",
+              "ToolTip": "C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\TPTAMBO\\FormSReporte3.cs [Dise\u00F1o]",
+              "RelativeToolTip": "TPTAMBO\\FormSReporte3.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T03:15:56.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormSReporte2.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\TPTAMBO\\FormSReporte2.cs",
+              "RelativeDocumentMoniker": "TPTAMBO\\FormSReporte2.cs",
+              "ToolTip": "C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\TPTAMBO\\FormSReporte2.cs [Dise\u00F1o]",
+              "RelativeToolTip": "TPTAMBO\\FormSReporte2.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T03:15:53.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormSReporte5.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\TPTAMBO\\FormSReporte5.cs",
+              "RelativeDocumentMoniker": "TPTAMBO\\FormSReporte5.cs",
+              "ToolTip": "C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\TPTAMBO\\FormSReporte5.cs [Dise\u00F1o]",
+              "RelativeToolTip": "TPTAMBO\\FormSReporte5.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T03:16:03.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormPrincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\TPTAMBO\\FormPrincipal.cs",
+              "RelativeDocumentMoniker": "TPTAMBO\\FormPrincipal.cs",
+              "ToolTip": "C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\TPTAMBO\\FormPrincipal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "TPTAMBO\\FormPrincipal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T03:01:36.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormSReporte4.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\TPTAMBO\\FormSReporte4.cs",
+              "RelativeDocumentMoniker": "TPTAMBO\\FormSReporte4.cs",
+              "ToolTip": "C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\TPTAMBO\\FormSReporte4.cs [Dise\u00F1o]",
+              "RelativeToolTip": "TPTAMBO\\FormSReporte4.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T03:16:00.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NDetalleBoleta.cs",
+              "DocumentMoniker": "C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\Negocio\\NDetalleBoleta.cs",
+              "RelativeDocumentMoniker": "Negocio\\NDetalleBoleta.cs",
+              "ToolTip": "C:\\Users\\fabia\\Downloads\\TF_U202125983\\TF_U202125983\\TPTAMBO\\Negocio\\NDetalleBoleta.cs",
+              "RelativeToolTip": "Negocio\\NDetalleBoleta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T03:01:34.874Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

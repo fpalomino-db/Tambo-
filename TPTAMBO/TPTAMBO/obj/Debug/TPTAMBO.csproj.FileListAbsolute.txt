@@ -1,0 +1,132 @@
+C:\Users\USUARIO\source\repos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.csproj.AssemblyReference.cache
+C:\Users\USUARIO\source\repos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormLogin.resources
+C:\Users\USUARIO\source\repos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormPrincipal.resources
+C:\Users\USUARIO\source\repos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormRTrabajador.resources
+C:\Users\USUARIO\source\repos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.Properties.Resources.resources
+C:\Users\USUARIO\source\repos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.csproj.GenerateResource.cache
+C:\Users\USUARIO\source\repos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\source\repos\TPTAMBO\TPTAMBO\bin\Debug\TPTAMBO.exe.config
+C:\Users\USUARIO\source\repos\TPTAMBO\TPTAMBO\bin\Debug\TPTAMBO.exe
+C:\Users\USUARIO\source\repos\TPTAMBO\TPTAMBO\bin\Debug\TPTAMBO.pdb
+C:\Users\USUARIO\source\repos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.exe
+C:\Users\USUARIO\source\repos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.pdb
+C:\Users\USUARIO\source\repos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormRSucursal.resources
+C:\Users\USUARIO\source\repos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormRCategoria.resources
+C:\Users\USUARIO\source\repos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormRProducto.resources
+C:\Users\USUARIO\source\repos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormLBoletas.resources
+C:\Users\USUARIO\source\repos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormLInventario.resources
+C:\Users\USUARIO\source\repos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte1.resources
+C:\Users\USUARIO\source\repos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte2.resources
+C:\Users\USUARIO\source\repos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte3.resources
+C:\Users\USUARIO\source\repos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte4.resources
+C:\Users\USUARIO\source\repos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte5.resources
+C:\Users\fabia\Downloads\TPTAMBO\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.csproj.AssemblyReference.cache
+C:\Users\fabia\Downloads\TPTAMBO\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.exe
+C:\Users\fabia\Downloads\TPTAMBO\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.pdb
+C:\Users\fabia\Downloads\TPTAMBO\TPTAMBO\TPTAMBO\bin\Debug\TPTAMBO.exe.config
+C:\Users\fabia\Downloads\TPTAMBO\TPTAMBO\TPTAMBO\bin\Debug\TPTAMBO.exe
+C:\Users\fabia\Downloads\TPTAMBO\TPTAMBO\TPTAMBO\bin\Debug\TPTAMBO.pdb
+C:\Users\fabia\Downloads\TPTAMBO\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormLBoletas.resources
+C:\Users\fabia\Downloads\TPTAMBO\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormLInventario.resources
+C:\Users\fabia\Downloads\TPTAMBO\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormLogin.resources
+C:\Users\fabia\Downloads\TPTAMBO\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormPrincipal.resources
+C:\Users\fabia\Downloads\TPTAMBO\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormRCategoria.resources
+C:\Users\fabia\Downloads\TPTAMBO\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormRProducto.resources
+C:\Users\fabia\Downloads\TPTAMBO\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormRSucursal.resources
+C:\Users\fabia\Downloads\TPTAMBO\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormRTrabajador.resources
+C:\Users\fabia\Downloads\TPTAMBO\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte1.resources
+C:\Users\fabia\Downloads\TPTAMBO\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte2.resources
+C:\Users\fabia\Downloads\TPTAMBO\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte3.resources
+C:\Users\fabia\Downloads\TPTAMBO\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte4.resources
+C:\Users\fabia\Downloads\TPTAMBO\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte5.resources
+C:\Users\fabia\Downloads\TPTAMBO\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.Properties.Resources.resources
+C:\Users\fabia\Downloads\TPTAMBO\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.csproj.GenerateResource.cache
+C:\Users\fabia\Downloads\TPTAMBO\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.csproj.CoreCompileInputs.cache
+C:\Users\fabia\Downloads\TPTAMB0\TPTAMBO\TPTAMBO\bin\Debug\TPTAMBO.exe.config
+C:\Users\fabia\Downloads\TPTAMB0\TPTAMBO\TPTAMBO\bin\Debug\TPTAMBO.exe
+C:\Users\fabia\Downloads\TPTAMB0\TPTAMBO\TPTAMBO\bin\Debug\TPTAMBO.pdb
+C:\Users\fabia\Downloads\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.csproj.AssemblyReference.cache
+C:\Users\fabia\Downloads\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormLBoletas.resources
+C:\Users\fabia\Downloads\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormLInventario.resources
+C:\Users\fabia\Downloads\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormLogin.resources
+C:\Users\fabia\Downloads\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormPrincipal.resources
+C:\Users\fabia\Downloads\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormRCategoria.resources
+C:\Users\fabia\Downloads\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormRProducto.resources
+C:\Users\fabia\Downloads\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormRSucursal.resources
+C:\Users\fabia\Downloads\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormRTrabajador.resources
+C:\Users\fabia\Downloads\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte1.resources
+C:\Users\fabia\Downloads\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte2.resources
+C:\Users\fabia\Downloads\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte3.resources
+C:\Users\fabia\Downloads\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte4.resources
+C:\Users\fabia\Downloads\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte5.resources
+C:\Users\fabia\Downloads\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.Properties.Resources.resources
+C:\Users\fabia\Downloads\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.csproj.GenerateResource.cache
+C:\Users\fabia\Downloads\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.csproj.CoreCompileInputs.cache
+C:\Users\fabia\Downloads\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.exe
+C:\Users\fabia\Downloads\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.pdb
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\TPTAMB0\TPTAMBO\TPTAMBO\bin\Debug\TPTAMBO.exe.config
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\TPTAMB0\TPTAMBO\TPTAMBO\bin\Debug\TPTAMBO.exe
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\TPTAMB0\TPTAMBO\TPTAMBO\bin\Debug\TPTAMBO.pdb
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.csproj.AssemblyReference.cache
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormLBoletas.resources
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormLInventario.resources
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormLogin.resources
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormPrincipal.resources
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormRCategoria.resources
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormRProducto.resources
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormRSucursal.resources
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormRTrabajador.resources
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte1.resources
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte2.resources
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte3.resources
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte4.resources
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte5.resources
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.Properties.Resources.resources
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.csproj.GenerateResource.cache
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.csproj.CoreCompileInputs.cache
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.exe
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.pdb
+C:\Users\PROPIETARIO\Documents\Funda Sistemas\TPTAMB0\TPTAMBO\TPTAMBO\bin\Debug\TPTAMBO.exe.config
+C:\Users\PROPIETARIO\Documents\Funda Sistemas\TPTAMB0\TPTAMBO\TPTAMBO\bin\Debug\TPTAMBO.exe
+C:\Users\PROPIETARIO\Documents\Funda Sistemas\TPTAMB0\TPTAMBO\TPTAMBO\bin\Debug\TPTAMBO.pdb
+C:\Users\PROPIETARIO\Documents\Funda Sistemas\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.csproj.AssemblyReference.cache
+C:\Users\PROPIETARIO\Documents\Funda Sistemas\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormLBoletas.resources
+C:\Users\PROPIETARIO\Documents\Funda Sistemas\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormLInventario.resources
+C:\Users\PROPIETARIO\Documents\Funda Sistemas\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormLogin.resources
+C:\Users\PROPIETARIO\Documents\Funda Sistemas\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormPrincipal.resources
+C:\Users\PROPIETARIO\Documents\Funda Sistemas\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormRCategoria.resources
+C:\Users\PROPIETARIO\Documents\Funda Sistemas\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormRProducto.resources
+C:\Users\PROPIETARIO\Documents\Funda Sistemas\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormRSucursal.resources
+C:\Users\PROPIETARIO\Documents\Funda Sistemas\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormRTrabajador.resources
+C:\Users\PROPIETARIO\Documents\Funda Sistemas\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte1.resources
+C:\Users\PROPIETARIO\Documents\Funda Sistemas\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte2.resources
+C:\Users\PROPIETARIO\Documents\Funda Sistemas\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte3.resources
+C:\Users\PROPIETARIO\Documents\Funda Sistemas\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte4.resources
+C:\Users\PROPIETARIO\Documents\Funda Sistemas\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte5.resources
+C:\Users\PROPIETARIO\Documents\Funda Sistemas\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.Properties.Resources.resources
+C:\Users\PROPIETARIO\Documents\Funda Sistemas\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.csproj.GenerateResource.cache
+C:\Users\PROPIETARIO\Documents\Funda Sistemas\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.csproj.CoreCompileInputs.cache
+C:\Users\PROPIETARIO\Documents\Funda Sistemas\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.exe
+C:\Users\PROPIETARIO\Documents\Funda Sistemas\TPTAMB0\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.pdb
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\Documentos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.csproj.AssemblyReference.cache
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\Documentos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormLBoletas.resources
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\Documentos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormLInventario.resources
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\Documentos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormLogin.resources
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\Documentos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormPrincipal.resources
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\Documentos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormRCategoria.resources
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\Documentos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormRProducto.resources
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\Documentos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormRSucursal.resources
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\Documentos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormRTrabajador.resources
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\Documentos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte1.resources
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\Documentos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte2.resources
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\Documentos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte3.resources
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\Documentos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte4.resources
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\Documentos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.FormSReporte5.resources
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\Documentos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.Properties.Resources.resources
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\Documentos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.csproj.GenerateResource.cache
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\Documentos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.csproj.CoreCompileInputs.cache
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\Documentos\TPTAMBO\TPTAMBO\bin\Debug\TPTAMBO.exe.config
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\Documentos\TPTAMBO\TPTAMBO\bin\Debug\TPTAMBO.exe
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\Documentos\TPTAMBO\TPTAMBO\bin\Debug\TPTAMBO.pdb
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\Documentos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.exe
+D:\UPC\FUNDAMENTOS DE PROGRAMACION+\TRABAJO FINAL\TAMBO\Documentos\TPTAMBO\TPTAMBO\obj\Debug\TPTAMBO.pdb
